@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="860" viewBox="0 0 1280 860" role="img" aria-labelledby="title desc">
+<title id="title">前景截断一条线，余下的台阶从哪里开始</title>
+<desc id="desc">正交线从零走到十二、四。挡板遮挡横坐标三至八。右半段按原线相位恢复，站五只露出尾部。</desc>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="0" y="0" width="1280" height="860" rx="0" fill="#f7f9f8" stroke="none" stroke-width="1"/>
+<rect x="44" y="35" width="64" height="46" rx="7" fill="#122e43" stroke="none" stroke-width="0"/>
+<text x="76" y="67" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">07</text>
+<text x="128" y="70" font-size="32" fill="#122e43" font-weight="700" text-anchor="start">前景截断一条线，余下的台阶从哪里开始</text>
+<text x="1234" y="67" font-size="18" fill="#496174" font-weight="700" text-anchor="end">HiBit   /   CORE     +     07</text>
+<rect x="44" y="109" width="1192" height="499" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="72" y="151" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">正交投影</text>
+<text x="204" y="151" font-size="20" fill="#496174" font-weight="400" text-anchor="start">g = 1　 D = 0.8　 N = 8</text>
+<rect x="612" y="135" width="28" height="15" rx="2" fill="#be4e22" stroke="none" stroke-width="0"/>
+<text x="650" y="151" font-size="19" fill="#496174" font-weight="400" text-anchor="start">可见笔形</text>
+<rect x="794" y="135" width="28" height="15" rx="2" fill="#b1c2df" stroke="none" stroke-width="0"/>
+<text x="832" y="151" font-size="19" fill="#496174" font-weight="400" text-anchor="start">被挡笔形</text>
+<rect x="981" y="135" width="28" height="15" rx="2" fill="#315da8" stroke="none" stroke-width="0"/>
+<text x="1019" y="151" font-size="19" fill="#496174" font-weight="400" text-anchor="start">挡板  z = 1</text>
+<rect x="478" y="179" width="270" height="378" rx="0" fill="#e8effb" stroke="none" stroke-width="1"/>
+<polyline points="316,557 316,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="370,557 370,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="424,557 424,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="478,557 478,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="532,557 532,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="586,557 586,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="640,557 640,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="694,557 694,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="748,557 748,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="802,557 802,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="856,557 856,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="910,557 910,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="964,557 964,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,557 964,557" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,503 964,503" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,449 964,449" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,395 964,395" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,341 964,341" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,287 964,287" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,233 964,233" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,179 964,179" fill="none" stroke="#c9d6dc" stroke-width="1"/>
+<polyline points="316,557 316,178" fill="none" stroke="#496174" stroke-width="1.8"/>
+<polygon points="316,171 311,183 321,183" fill="#496174" stroke="none" stroke-width="1"/>
+<polyline points="316,503 1000,503" fill="none" stroke="#496174" stroke-width="1.8"/>
+<polygon points="1007,503 995,498 995,508" fill="#496174" stroke="none" stroke-width="1"/>
+<text x="278" y="509" font-size="17" fill="#496174" font-weight="400" text-anchor="end">0</text>
+<text x="278" y="401" font-size="17" fill="#496174" font-weight="400" text-anchor="end">2</text>
+<text x="278" y="293" font-size="17" fill="#496174" font-weight="400" text-anchor="end">4</text>
+<text x="278" y="185" font-size="17" fill="#496174" font-weight="400" text-anchor="end">6</text>
+<text x="316" y="589" font-size="19" fill="#496174" font-weight="600" text-anchor="middle">0</text>
+<text x="478" y="589" font-size="19" fill="#496174" font-weight="600" text-anchor="middle">3</text>
+<text x="748" y="589" font-size="19" fill="#496174" font-weight="600" text-anchor="middle">8</text>
+<text x="964" y="589" font-size="19" fill="#496174" font-weight="600" text-anchor="middle">12</text>
+<text x="1026" y="509" font-size="18" fill="#496174" font-weight="400" text-anchor="start">x / g</text>
+<text x="187" y="193" font-size="18" fill="#496174" font-weight="400" text-anchor="start">y / g</text>
+<rect x="294.4" y="481.4" width="79.92" height="43.2" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<rect x="374.32" y="428.12" width="43.2" height="96.48" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<rect x="417.52" y="428.12" width="60.48" height="43.2" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<rect x="478" y="428.12" width="56.16" height="43.2" rx="0" fill="#b1c2df" stroke="#b1c2df" stroke-width="0.4"/>
+<rect x="534.16" y="374.84" width="43.2" height="96.48" rx="0" fill="#b1c2df" stroke="#b1c2df" stroke-width="0.4"/>
+<rect x="577.36" y="374.84" width="116.64" height="43.2" rx="0" fill="#b1c2df" stroke="#b1c2df" stroke-width="0.4"/>
+<rect x="694" y="321.56" width="43.2" height="96.48" rx="0" fill="#b1c2df" stroke="#b1c2df" stroke-width="0.4"/>
+<rect x="737.2" y="321.56" width="10.8" height="43.2" rx="0" fill="#b1c2df" stroke="#b1c2df" stroke-width="0.4"/>
+<rect x="748" y="321.56" width="105.84" height="43.2" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<rect x="853.84" y="268.28" width="43.2" height="96.48" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<rect x="897.04" y="268.28" width="61.472" height="43.2" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<rect x="958.512" y="265.4" width="2.335" height="46.08" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<rect x="960.848" y="265.4" width="24.752" height="43.2" rx="0" fill="#be4e22" stroke="#be4e22" stroke-width="0.4"/>
+<polyline points="316,503 964,287" fill="none" stroke="#122e43" stroke-width="2.4" stroke-dasharray="6 6"/>
+<circle cx="316" cy="503" r="4.6" fill="#122e43" stroke="#ffffff" stroke-width="2"/>
+<circle cx="397" cy="476" r="4.6" fill="#122e43" stroke="#ffffff" stroke-width="2"/>
+<circle cx="478" cy="449" r="4.6" fill="#122e43" stroke="#ffffff" stroke-width="2"/>
+<circle cx="559" cy="422" r="4.6" fill="#496174" stroke="#ffffff" stroke-width="2"/>
+<circle cx="640" cy="395" r="4.6" fill="#496174" stroke="#ffffff" stroke-width="2"/>
+<circle cx="721" cy="368" r="4.6" fill="#496174" stroke="#ffffff" stroke-width="2"/>
+<circle cx="802" cy="341" r="4.6" fill="#122e43" stroke="#ffffff" stroke-width="2"/>
+<circle cx="883" cy="314" r="4.6" fill="#122e43" stroke="#ffffff" stroke-width="2"/>
+<circle cx="964" cy="287" r="4.6" fill="#122e43" stroke="#ffffff" stroke-width="2"/>
+<polyline points="478,179 478,557" fill="none" stroke="#315da8" stroke-width="2.6"/>
+<polyline points="748,179 748,557" fill="none" stroke="#315da8" stroke-width="2.6"/>
+<polyline points="478,179 748,179" fill="none" stroke="#315da8" stroke-width="2"/>
+<text x="613" y="218" font-size="18" fill="#315da8" font-weight="700" text-anchor="middle">挡板向下延至 y = −2</text>
+<text x="74" y="305" font-size="21" fill="#122e43" font-weight="700" text-anchor="start">完整源段决定</text>
+<text x="74" y="340" font-size="21" fill="#122e43" font-weight="700" text-anchor="start">阶梯的位置</text>
+<text x="74" y="385" font-size="18" fill="#496174" font-weight="400" text-anchor="start">虚线为中心线</text>
+<text x="74" y="417" font-size="18" fill="#496174" font-weight="400" text-anchor="start">圆点为站界</text>
+<polyline points="997,346 963,346 912,325" fill="none" stroke="#496174" stroke-width="1.6"/>
+<text x="1010" y="350" font-size="20" fill="#be4e22" font-weight="700" text-anchor="start">沿用原台阶</text>
+<text x="1010" y="391" font-size="18" fill="#496174" font-weight="400" text-anchor="start">不从切口起步</text>
+<rect x="44" y="625" width="1192" height="130" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="72" y="674" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">源站编号 k</text>
+<text x="72" y="719" font-size="19" fill="#496174" font-weight="400" text-anchor="start">可见参数 t</text>
+<rect x="316" y="648" width="81" height="39" rx="0" fill="#fff0e3" stroke="#ffffff" stroke-width="1.4"/>
+<text x="356.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">0</text>
+<rect x="397" y="648" width="81" height="39" rx="0" fill="#fff0e3" stroke="#ffffff" stroke-width="1.4"/>
+<text x="437.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">1</text>
+<rect x="478" y="648" width="81" height="39" rx="0" fill="#e8effb" stroke="#ffffff" stroke-width="1.4"/>
+<text x="518.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">2</text>
+<rect x="559" y="648" width="81" height="39" rx="0" fill="#e8effb" stroke="#ffffff" stroke-width="1.4"/>
+<text x="599.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">3</text>
+<rect x="640" y="648" width="81" height="39" rx="0" fill="#e8effb" stroke="#ffffff" stroke-width="1.4"/>
+<text x="680.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">4</text>
+<rect x="721" y="648" width="81" height="39" rx="0" fill="#fff0e3" stroke="#ffffff" stroke-width="1.4"/>
+<rect x="722" y="649" width="26" height="37" rx="0" fill="#e8effb" stroke="none" stroke-width="1"/>
+<text x="761.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">5</text>
+<rect x="802" y="648" width="81" height="39" rx="0" fill="#fff0e3" stroke="#ffffff" stroke-width="1.4"/>
+<text x="842.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">6</text>
+<rect x="883" y="648" width="81" height="39" rx="0" fill="#fff0e3" stroke="#ffffff" stroke-width="1.4"/>
+<text x="923.5" y="675" font-size="19" fill="#122e43" font-weight="700" text-anchor="middle">7</text>
+<rect x="316" y="691" width="162" height="7" rx="0" fill="#be4e22" stroke="none" stroke-width="1"/>
+<rect x="478" y="691" width="270" height="7" rx="0" fill="#9cafd2" stroke="none" stroke-width="1"/>
+<rect x="748" y="691" width="216" height="7" rx="0" fill="#be4e22" stroke="none" stroke-width="1"/>
+<polyline points="316,687 316,705" fill="none" stroke="#122e43" stroke-width="1.8"/>
+<text x="316" y="732" font-size="18" fill="#122e43" font-weight="600" text-anchor="middle">0</text>
+<polyline points="478,687 478,705" fill="none" stroke="#122e43" stroke-width="1.8"/>
+<text x="478" y="732" font-size="18" fill="#122e43" font-weight="600" text-anchor="middle">1/4</text>
+<polyline points="748,687 748,705" fill="none" stroke="#122e43" stroke-width="1.8"/>
+<text x="748" y="732" font-size="18" fill="#122e43" font-weight="600" text-anchor="middle">2/3</text>
+<polyline points="964,687 964,705" fill="none" stroke="#122e43" stroke-width="1.8"/>
+<text x="964" y="732" font-size="18" fill="#122e43" font-weight="600" text-anchor="middle">1</text>
+<text x="1004" y="677" font-size="19" fill="#122e43" font-weight="700" text-anchor="start">第 5 站仅余尾段</text>
+<text x="1004" y="717" font-size="18" fill="#496174" font-weight="400" text-anchor="start">从 t = 2/3 可见</text>
+<polyline points="44,782 1236,782" fill="none" stroke="#c9d6dc" stroke-width="1.6"/>
+<text x="46" y="827" font-size="20" fill="#496174" font-weight="400" text-anchor="start">改变挡板深度只裁去中段。这里展示中心线判定，宿主还需再验笔肩深度。</text>
+<text x="1234" y="827" font-size="18" fill="#496174" font-weight="500" text-anchor="end">visibility   /   drawRuns</text>
+</g>
+</svg>

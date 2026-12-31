@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="762" viewBox="0 0 1280 762" role="img" aria-labelledby="title desc">
+<title id="title">台阶定笔形，细分定验算密度</title>
+<desc id="desc">长轴三粒短轴一点五粒，笔径零点八粒。完整转折宽零点八，余级宽零点四。右侧分别显示端盖和细分。</desc>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="0" y="0" width="1280" height="762" rx="0" fill="#f7f9f8" stroke="none" stroke-width="1"/>
+<rect x="44" y="35" width="64" height="46" rx="7" fill="#122e43" stroke="none" stroke-width="0"/>
+<text x="76" y="67" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">08</text>
+<text x="128" y="70" font-size="32" fill="#122e43" font-weight="700" text-anchor="start">台阶定笔形，细分定验算密度</text>
+<text x="1234" y="67" font-size="18" fill="#496174" font-weight="700" text-anchor="end">HiBit   /   CORE     +     08</text>
+<rect x="44" y="115" width="665" height="540" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="70" y="158" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">A   平台、转折与余级</text>
+<text x="70" y="200" font-size="20" fill="#496174" font-weight="400" text-anchor="start">U = 3　 V = 1.5　 D = 0.8　 p = 1</text>
+<polyline points="120,521 580,521" fill="none" stroke="#c9d6dc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="106" y="527" font-size="18" fill="#496174" font-weight="500" text-anchor="end">0</text>
+<polyline points="120,381 580,381" fill="none" stroke="#c9d6dc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="106" y="387" font-size="18" fill="#496174" font-weight="500" text-anchor="end">1</text>
+<polyline points="120,311 580,311" fill="none" stroke="#c9d6dc" stroke-width="1.5" stroke-dasharray="4 5"/>
+<text x="106" y="317" font-size="18" fill="#496174" font-weight="500" text-anchor="end">1.5</text>
+<rect x="150" y="465" width="84" height="112" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<rect x="234" y="325" width="112" height="252" rx="0" fill="#f6b485" stroke="none" stroke-width="1"/>
+<rect x="346" y="325" width="126" height="112" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<rect x="472" y="255" width="56" height="182" rx="0" fill="#f6b485" stroke="none" stroke-width="1"/>
+<rect x="528" y="255" width="42" height="112" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<polyline points="150,465 234,465 234,325 472,325 472,255 570,255 570,367 528,367 528,437 346,437 346,577 150,577 150,465" fill="none" stroke="#122e43" stroke-width="2"/>
+<polyline points="150,521 570,311" fill="none" stroke="#496174" stroke-width="2" stroke-dasharray="6 6"/>
+<polyline points="150,521 290,521 290,381 500,381 500,311 570,311" fill="none" stroke="#122e43" stroke-width="3"/>
+<circle cx="290" cy="451" r="6" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="500" cy="346" r="6" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<polyline points="234,304 346,304" fill="none" stroke="#be4e22" stroke-width="2"/>
+<polyline points="234,298 234,310" fill="none" stroke="#be4e22" stroke-width="2"/>
+<polyline points="346,298 346,310" fill="none" stroke="#be4e22" stroke-width="2"/>
+<text x="290" y="291" font-size="19" fill="#be4e22" font-weight="700" text-anchor="middle">2e = 0.8</text>
+<polyline points="472,242 528,242" fill="none" stroke="#be4e22" stroke-width="2"/>
+<polyline points="472,236 472,248" fill="none" stroke="#be4e22" stroke-width="2"/>
+<polyline points="528,236 528,248" fill="none" stroke="#be4e22" stroke-width="2"/>
+<text x="500" y="229" font-size="19" fill="#be4e22" font-weight="700" text-anchor="middle">2e = 0.4</text>
+<polyline points="591,255 591,367" fill="none" stroke="#007c72" stroke-width="2"/>
+<polyline points="584,255 598,255" fill="none" stroke="#007c72" stroke-width="2"/>
+<polyline points="584,367 598,367" fill="none" stroke="#007c72" stroke-width="2"/>
+<text x="606" y="318" font-size="21" fill="#007c72" font-weight="700" text-anchor="start">D</text>
+<polyline points="461,462 500,462 500,443" fill="none" stroke="#be4e22" stroke-width="2"/>
+<text x="421" y="502" font-size="19" fill="#be4e22" font-weight="700" text-anchor="start">余高 0.5，转折减半</text>
+<rect x="80" y="608" width="23" height="15" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<text x="114" y="624" font-size="18" fill="#496174" font-weight="400" text-anchor="start">平台</text>
+<rect x="201" y="608" width="23" height="15" rx="0" fill="#f6b485" stroke="none" stroke-width="1"/>
+<text x="235" y="624" font-size="18" fill="#496174" font-weight="400" text-anchor="start">转折</text>
+<circle cx="338" cy="615" r="6" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<text x="355" y="624" font-size="18" fill="#496174" font-weight="400" text-anchor="start">转折中点</text>
+<polyline points="496,615 536,615" fill="none" stroke="#496174" stroke-width="2" stroke-dasharray="5 5"/>
+<text x="547" y="624" font-size="18" fill="#496174" font-weight="400" text-anchor="start">源线</text>
+<rect x="725" y="115" width="511" height="272" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="750" y="158" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">B   端盖取决于源连接</text>
+<rect x="773" y="237" width="119" height="32" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<rect x="876" y="195" width="32" height="58" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<rect x="892" y="237" width="16" height="32" rx="0" fill="#007c72" stroke="none" stroke-width="1"/>
+<polyline points="774,253 892,253" fill="none" stroke="#122e43" stroke-width="2"/>
+<polyline points="892,253 892,195" fill="none" stroke="#122e43" stroke-width="2"/>
+<circle cx="892" cy="253" r="5" fill="#122e43" stroke="#ffffff" stroke-width="2"/>
+<rect x="1003" y="237" width="67" height="32" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<rect x="1121" y="237" width="74" height="32" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<polyline points="1003,253 1070,253" fill="none" stroke="#122e43" stroke-width="2"/>
+<polyline points="1121,253 1195,253" fill="none" stroke="#122e43" stroke-width="2"/>
+<rect x="1070" y="204" width="51" height="91" rx="0" fill="#e8effb" stroke="#315da8" stroke-width="1.5"/>
+<text x="845" y="326" font-size="20" fill="#122e43" font-weight="700" text-anchor="middle">互连共端</text>
+<text x="845" y="358" font-size="18" fill="#496174" font-weight="400" text-anchor="middle">只留一份端盖</text>
+<text x="1096" y="326" font-size="20" fill="#122e43" font-weight="700" text-anchor="middle">遮挡断点</text>
+<text x="1096" y="358" font-size="18" fill="#496174" font-weight="400" text-anchor="middle">不向缺口外伸</text>
+<rect x="725" y="403" width="511" height="252" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="750" y="447" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">C   同一平台，两种细分</text>
+<rect x="852" y="480" width="351" height="34" rx="0" fill="#b8e6d9" stroke="#007c72" stroke-width="1.7"/>
+<polyline points="969,480 969,514" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="1086,480 1086,514" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<text x="753" y="504" font-size="19" fill="#496174" font-weight="400" text-anchor="start">较疏</text>
+<rect x="852" y="541" width="351" height="34" rx="0" fill="#b8e6d9" stroke="#007c72" stroke-width="1.7"/>
+<polyline points="891,541 891,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="930,541 930,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="969,541 969,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="1008,541 1008,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="1047,541 1047,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="1086,541 1086,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="1125,541 1125,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<polyline points="1164,541 1164,575" fill="none" stroke="#007c72" stroke-width="1.6"/>
+<text x="753" y="565" font-size="19" fill="#496174" font-weight="400" text-anchor="start">较密</text>
+<text x="752" y="621" font-size="19" fill="#122e43" font-weight="400" text-anchor="start">细片数量改变，平台宽度与高度保持。</text>
+<polyline points="44,684 1236,684" fill="none" stroke="#c9d6dc" stroke-width="1.6"/>
+<text x="46" y="729" font-size="20" fill="#496174" font-weight="400" text-anchor="start">左图只画笔身，省略外端盖。旋转后绘制长轴可切换，站号仍沿绑定路径排列。</text>
+<text x="1234" y="729" font-size="18" fill="#496174" font-weight="500" text-anchor="end">pen.mjs   /   shape.mjs</text>
+</g>
+</svg>

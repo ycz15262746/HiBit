@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">两类单元共用姿态，各自保留什么</title>
+<desc id="desc">表面绑定保留裁片的源面地址，线绑定保留源站。视图更新后，宿主统一处理深度、光照与光栅化。</desc>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#f7f9f8" stroke="none" stroke-width="1"/>
+<rect x="44" y="35" width="64" height="46" rx="7" fill="#122e43" stroke="none" stroke-width="0"/>
+<text x="76" y="67" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">05</text>
+<text x="128" y="70" font-size="32" fill="#122e43" font-weight="700" text-anchor="start">两类单元共用姿态，各自保留什么</text>
+<text x="1234" y="67" font-size="18" fill="#496174" font-weight="700" text-anchor="end">HiBit   /   CORE     +     05</text>
+<text x="48" y="134" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">绑定姿态  /  共用粒长 g</text>
+<text x="491" y="134" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">当前姿态  /  正交视图</text>
+<text x="947" y="134" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">宿主绘制</text>
+<rect x="44" y="161" width="388" height="210" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<rect x="64" y="181" width="7" height="27" rx="3" fill="#007c72" stroke="none" stroke-width="0"/>
+<text x="84" y="203" font-size="22" fill="#007c72" font-weight="700" text-anchor="start">表面表达单元</text>
+<text x="402" y="202" font-size="18" fill="#496174" font-weight="500" text-anchor="end">bindSurface</text>
+<rect x="71" y="239" width="33" height="33" rx="0" fill="#e6f6f0" stroke="#007c72" stroke-width="1.4"/>
+<rect x="71" y="272" width="33" height="33" rx="0" fill="#e6f6f0" stroke="#007c72" stroke-width="1.4"/>
+<rect x="71" y="305" width="33" height="33" rx="0" fill="#b8e6d9" stroke="#007c72" stroke-width="1.4"/>
+<rect x="104" y="239" width="33" height="33" rx="0" fill="#e6f6f0" stroke="#007c72" stroke-width="1.4"/>
+<rect x="104" y="272" width="33" height="33" rx="0" fill="#b8e6d9" stroke="#007c72" stroke-width="1.4"/>
+<rect x="104" y="305" width="33" height="33" rx="0" fill="#e6f6f0" stroke="#007c72" stroke-width="1.4"/>
+<rect x="137" y="239" width="33" height="33" rx="0" fill="#b8e6d9" stroke="#007c72" stroke-width="1.4"/>
+<rect x="137" y="272" width="33" height="33" rx="0" fill="#e6f6f0" stroke="#007c72" stroke-width="1.4"/>
+<rect x="137" y="305" width="33" height="33" rx="0" fill="#e6f6f0" stroke="#007c72" stroke-width="1.4"/>
+<polyline points="71,338 170,239" fill="none" stroke="#122e43" stroke-width="2.6"/>
+<circle cx="120.5" cy="288.5" r="5" fill="#007c72" stroke="#ffffff" stroke-width="2"/>
+<text x="199" y="256" font-size="21" fill="#122e43" font-weight="700" text-anchor="start">源面与重心权重</text>
+<text x="199" y="295" font-size="20" fill="#496174" font-weight="400" text-anchor="start">格号与单元 ID</text>
+<text x="199" y="332" font-size="20" fill="#496174" font-weight="400" text-anchor="start">材质与采样色</text>
+<polyline points="441,266 471,266" fill="none" stroke="#007c72" stroke-width="2.5"/>
+<polygon points="478,266 466,261 466,271" fill="#007c72" stroke="none" stroke-width="1"/>
+<rect x="488" y="161" width="395" height="210" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="512" y="203" font-size="22" fill="#007c72" font-weight="700" text-anchor="start">恢复裁片位置</text>
+<text x="860" y="202" font-size="17" fill="#496174" font-weight="500" text-anchor="end">surfaceTriangles</text>
+<polygon points="514,256 546,248 553,279 521,285" fill="#b8e6d9" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="521,285 553,279 560,310 528,314" fill="#e6f6f0" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="528,314 560,310 567,341 535,343" fill="#e6f6f0" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="546,248 578,240 585,273 553,279" fill="#e6f6f0" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="553,279 585,273 592,306 560,310" fill="#b8e6d9" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="560,310 592,306 599,339 567,341" fill="#e6f6f0" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="578,240 610,232 617,267 585,273" fill="#e6f6f0" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="585,273 617,267 624,302 592,306" fill="#e6f6f0" stroke="#007c72" stroke-width="1.5"/>
+<polygon points="592,306 624,302 631,337 599,339" fill="#b8e6d9" stroke="#007c72" stroke-width="1.5"/>
+<text x="655" y="256" font-size="21" fill="#122e43" font-weight="700" text-anchor="start">同拓扑新顶点</text>
+<text x="655" y="295" font-size="20" fill="#496174" font-weight="400" text-anchor="start">沿用原面地址</text>
+<text x="655" y="332" font-size="20" fill="#496174" font-weight="400" text-anchor="start">输出带 ID 三角扇</text>
+<polyline points="893,266 923,266" fill="none" stroke="#007c72" stroke-width="2.5"/>
+<polygon points="930,266 918,261 918,271" fill="#007c72" stroke="none" stroke-width="1"/>
+<rect x="44" y="395" width="388" height="210" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<rect x="64" y="415" width="7" height="27" rx="3" fill="#be4e22" stroke="none" stroke-width="0"/>
+<text x="84" y="437" font-size="22" fill="#be4e22" font-weight="700" text-anchor="start">形状单元</text>
+<text x="402" y="436" font-size="18" fill="#496174" font-weight="500" text-anchor="end">bindLines</text>
+<polyline points="68,556 130,487 171,531" fill="none" stroke="#be4e22" stroke-width="3.5"/>
+<circle cx="68" cy="556" r="5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="83.5" cy="538.75" r="5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="99" cy="521.5" r="5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="114.5" cy="504.25" r="5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="130" cy="487" r="5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="150.5" cy="509" r="5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="171" cy="531" r="5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<text x="199" y="490" font-size="21" fill="#122e43" font-weight="700" text-anchor="start">源段与端口</text>
+<text x="199" y="529" font-size="20" fill="#496174" font-weight="400" text-anchor="start">固定站轴与站数 N</text>
+<text x="199" y="566" font-size="20" fill="#496174" font-weight="400" text-anchor="start">指定、剪影、沿面</text>
+<polyline points="441,500 471,500" fill="none" stroke="#be4e22" stroke-width="2.5"/>
+<polygon points="478,500 466,495 466,505" fill="#be4e22" stroke="none" stroke-width="1"/>
+<rect x="488" y="395" width="395" height="210" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="512" y="437" font-size="22" fill="#be4e22" font-weight="700" text-anchor="start">求可见窗口</text>
+<text x="860" y="436" font-size="17" fill="#496174" font-weight="500" text-anchor="end">drawLines</text>
+<rect x="515" y="545" width="26" height="22" rx="0" fill="#be4e22" stroke="none" stroke-width="1"/>
+<rect x="538" y="530" width="26" height="22" rx="0" fill="#be4e22" stroke="none" stroke-width="1"/>
+<rect x="584" y="500" width="26" height="22" rx="0" fill="#be4e22" stroke="none" stroke-width="1"/>
+<rect x="607" y="485" width="26" height="22" rx="0" fill="#be4e22" stroke="none" stroke-width="1"/>
+<rect x="565" y="472" width="17" height="100" rx="0" fill="#e8effb" stroke="#315da8" stroke-width="1.5"/>
+<text x="655" y="490" font-size="21" fill="#122e43" font-weight="700" text-anchor="start">整段确定阶梯</text>
+<text x="655" y="529" font-size="20" fill="#496174" font-weight="400" text-anchor="start">按窗口裁方笔</text>
+<text x="655" y="566" font-size="20" fill="#496174" font-weight="400" text-anchor="start">输出矩形与端深</text>
+<polyline points="893,500 923,500" fill="none" stroke="#be4e22" stroke-width="2.5"/>
+<polygon points="930,500 918,495 918,505" fill="#be4e22" stroke="none" stroke-width="1"/>
+<rect x="940" y="161" width="296" height="444" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="970" y="207" font-size="22" fill="#315da8" font-weight="700" text-anchor="start">统一视图与深度</text>
+<polygon points="980,304 1090,260 1198,304 1090,348" fill="#e8effb" stroke="#315da8" stroke-width="2"/>
+<polygon points="980,282 1090,238 1198,282 1090,326" fill="#b8e6d9" stroke="#007c72" stroke-width="2"/>
+<polygon points="980,260 1090,216 1198,260 1090,304" fill="#ffffff" stroke="#122e43" stroke-width="2"/>
+<polyline points="1028,266 1061,266 1061,251 1096,251 1096,235 1126,235" fill="none" stroke="#be4e22" stroke-width="10"/>
+<text x="969" y="391" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">逐片元核验笔肩</text>
+<text x="969" y="429" font-size="19" fill="#496174" font-weight="400" text-anchor="start">核对面 ID 和前景遮挡</text>
+<polyline points="970,461 1206,461" fill="none" stroke="#c9d6dc" stroke-width="2"/>
+<text x="969" y="504" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">独立计算光影</text>
+<text x="969" y="543" font-size="19" fill="#496174" font-weight="400" text-anchor="start">当前法线、线站与灯光</text>
+<text x="969" y="576" font-size="19" fill="#496174" font-weight="400" text-anchor="start">输出覆盖与最终合成</text>
+<polyline points="44,642 1236,642" fill="none" stroke="#c9d6dc" stroke-width="1.6"/>
+<text x="46" y="687" font-size="20" fill="#496174" font-weight="400" text-anchor="start">改变灯光可沿用几何。改变视角需复核剪影与遮挡，源面地址和站数仍保留。</text>
+<text x="1234" y="687" font-size="18" fill="#496174" font-weight="500" text-anchor="end">绑定  →  每帧  →  合成</text>
+</g>
+</svg>

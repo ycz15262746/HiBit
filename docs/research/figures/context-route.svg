@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="982" viewBox="0 0 1560 982" role="img" aria-labelledby="title desc" font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+<title id="title">两条美术路线中的三维制作选择</title>
+<desc id="desc">上排为像素美术，下排为日式手绘美术。四条竖线对照两边可以共用的制作方式。多朝向精灵、屏幕取样和体素是不同选择。</desc>
+<rect x="0" y="0" width="1560" height="982" fill="#F6F9F9"/>
+<g id="heading">
+<rect x="52" y="39" width="9" height="20" fill="#046C64"/>
+<rect x="52" y="59" width="9" height="20" fill="#A74423"/>
+<text x="80" y="71" font-size="32" fill="#162F43" font-weight="700" text-anchor="start">两条美术路线中的三维制作选择</text>
+<text x="52" y="121" font-size="25" fill="#40596A" font-weight="400" text-anchor="start">横向并列可组合的选择，纵向对照两条路线共用的技术。排列不表示年代、因果或必经顺序。</text>
+</g>
+<g id="pixel-art" transform="translate(0 164)">
+<path d="M153 107L1360 107" fill="none" stroke="#046C64" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="52" y="0" width="164" height="214" rx="15" fill="#046C64"/>
+<path d="M97 105V87H115V69H133V51H151V33H169V69H151V87H133V105Z" fill="#FFFFFF"/>
+<rect x="153" y="89" width="16" height="16" fill="#7CD6BE"/>
+<rect x="97" y="51" width="16" height="16" fill="#7CD6BE"/>
+<text x="134" y="163" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle">像素美术</text>
+<rect x="234" y="0" width="242" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="254" y="0" width="202" height="5" rx="2" fill="#046C64"/>
+<rect x="494" y="0" width="320" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="514" y="0" width="280" height="5" rx="2" fill="#046C64"/>
+<rect x="832" y="0" width="322" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="852" y="0" width="282" height="5" rx="2" fill="#046C64"/>
+<rect x="1172" y="0" width="336" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="1192" y="0" width="296" height="5" rx="2" fill="#046C64"/>
+<text x="355" y="67" font-size="26" fill="#046C64" font-weight="700" text-anchor="middle">逐帧精灵</text>
+<text x="355" y="116" font-size="24" fill="#162F43" font-weight="400" text-anchor="middle">轮廓与色簇</text>
+<text x="355" y="165" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">《合金弹头》</text>
+<path d="M523 52 h-9 v110 h9 M505 107 h9" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="525" cy="52" r="5" fill="#046C64"/>
+<circle cx="525" cy="162" r="5" fill="#046C64"/>
+<path d="M543 107L793 107" fill="none" stroke="#C7D6DA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="542" y="44" font-size="25" fill="#046C64" font-weight="700" text-anchor="start">预渲染精灵</text>
+<text x="542" y="81" font-size="24" fill="#162F43" font-weight="400" text-anchor="start">《大金刚国度》</text>
+<text x="542" y="151" font-size="25" fill="#046C64" font-weight="700" text-anchor="start">模型出图 → 手修</text>
+<text x="542" y="188" font-size="24" fill="#162F43" font-weight="400" text-anchor="start">《拳皇 XIII》</text>
+<path d="M861 52 h-9 v110 h9 M843 107 h9" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="863" cy="52" r="5" fill="#046C64"/>
+<circle cx="863" cy="162" r="5" fill="#046C64"/>
+<path d="M881 107L1133 107" fill="none" stroke="#C7D6DA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="880" y="44" font-size="25" fill="#046C64" font-weight="700" text-anchor="start">像素人物与三维场景</text>
+<text x="880" y="81" font-size="24" fill="#162F43" font-weight="400" text-anchor="start">《歧路旅人 II》</text>
+<text x="880" y="151" font-size="25" fill="#046C64" font-weight="700" text-anchor="start">多朝向精灵</text>
+<text x="880" y="188" font-size="24" fill="#162F43" font-weight="400" text-anchor="start">《EthrA》开发展示</text>
+<path d="M1201 52 h-9 v110 h9 M1183 107 h9" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1203" cy="52" r="5" fill="#046C64"/>
+<circle cx="1203" cy="162" r="5" fill="#046C64"/>
+<path d="M1221 107L1487 107" fill="none" stroke="#C7D6DA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1220" y="44" font-size="25" fill="#046C64" font-weight="700" text-anchor="start">屏幕网格</text>
+<text x="1220" y="81" font-size="24" fill="#162F43" font-weight="400" text-anchor="start">Godot 低分辨率视口</text>
+<text x="1220" y="151" font-size="25" fill="#046C64" font-weight="700" text-anchor="start">体素搭建</text>
+<text x="1220" y="188" font-size="24" fill="#162F43" font-weight="400" text-anchor="start">《Teardown》</text>
+</g>
+<g id="hand-drawn" transform="translate(0 578)">
+<path d="M153 107L1360 107" fill="none" stroke="#A74423" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="52" y="0" width="164" height="214" rx="15" fill="#A74423"/>
+<path d="M91 100 Q108 46 178 29 Q139 48 135 68 Q125 99 91 100Z" fill="#FFFFFF"/>
+<path d="M114 106 Q151 82 165 53 Q158 92 114 106Z" fill="#FFBC93"/>
+<text x="134" y="146" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle">日式手绘</text>
+<text x="134" y="183" font-size="28" fill="#FFFFFF" font-weight="700" text-anchor="middle">美术</text>
+<rect x="234" y="0" width="242" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="254" y="0" width="202" height="5" rx="2" fill="#A74423"/>
+<rect x="494" y="0" width="320" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="514" y="0" width="280" height="5" rx="2" fill="#A74423"/>
+<rect x="832" y="0" width="322" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="852" y="0" width="282" height="5" rx="2" fill="#A74423"/>
+<rect x="1172" y="0" width="336" height="214" rx="14" fill="#FFFFFF" stroke="#C1D3D6" stroke-width="2"/>
+<rect x="1192" y="0" width="296" height="5" rx="2" fill="#A74423"/>
+<text x="355" y="67" font-size="26" fill="#A74423" font-weight="700" text-anchor="middle">二维动画</text>
+<text x="355" y="116" font-size="24" fill="#162F43" font-weight="400" text-anchor="middle">关键画与中间画</text>
+<text x="355" y="165" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">也可分层驱动</text>
+<text x="654" y="67" font-size="26" fill="#A74423" font-weight="700" text-anchor="middle">手绘姿态 → 模型摆姿</text>
+<text x="654" y="116" font-size="24" fill="#162F43" font-weight="400" text-anchor="middle">参照线稿逐帧绘制</text>
+<text x="654" y="165" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">《苍翼默示录》</text>
+<text x="993" y="67" font-size="26" fill="#A74423" font-weight="700" text-anchor="middle">手绘动画与混合场景</text>
+<text x="993" y="116" font-size="24" fill="#162F43" font-weight="400" text-anchor="middle">横向运镜呈现纵深</text>
+<text x="993" y="165" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">《沉没意志》</text>
+<text x="1340" y="67" font-size="26" fill="#A74423" font-weight="700" text-anchor="middle">实时三渲二</text>
+<text x="1340" y="116" font-size="24" fill="#162F43" font-weight="400" text-anchor="middle">设计明暗分区与笔线</text>
+<text x="1340" y="165" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">《罪恶装备 Xrd》</text>
+</g>
+<g id="shared-techniques">
+<text x="134" y="487" font-size="26" fill="#40596A" font-weight="700" text-anchor="middle">共用技术</text>
+<path d="M355 378L355 409" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M355 538L355 578" fill="none" stroke="#A74423" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="355" cy="378" r="6" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<circle cx="355" cy="578" r="6" fill="#FFFFFF" stroke="#A74423" stroke-width="3"/>
+<g id="technique-1" transform="translate(355 447)">
+<rect x="-41" y="-33" width="62" height="48" rx="5" fill="#DFF3EF" stroke="#162F43" stroke-width="3"/>
+<rect x="-26" y="-20" width="64" height="50" rx="5" fill="#FFFFFF" stroke="#162F43" stroke-width="3"/>
+<path d="M-16 18L-1 -1L11 11L18 4L29 18Z" fill="#046C64"/>
+<circle cx="22" cy="-8" r="5" fill="#A74423"/>
+<text x="0" y="77" font-size="26" fill="#162F43" font-weight="700" text-anchor="middle">二维绘制</text>
+</g>
+<path d="M654 378L654 409" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M654 538L654 578" fill="none" stroke="#A74423" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="654" cy="378" r="6" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<circle cx="654" cy="578" r="6" fill="#FFFFFF" stroke="#A74423" stroke-width="3"/>
+<g id="technique-2" transform="translate(654 447)">
+<path d="M-59 -15L-34 -29L-10 -15V13L-34 27L-59 13Z" fill="#DFF3EF" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-59 -15L-34 0L-10 -15M-34 0V27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 0H18M11 -7L18 0L11 7" fill="none" stroke="#40596A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="28" y="-24" width="38" height="48" rx="4" fill="#FFFFFF" stroke="#162F43" stroke-width="3"/>
+<path d="M36 14V4L49 -9L59 1V14Z" fill="#A74423"/>
+<text x="0" y="77" font-size="26" fill="#162F43" font-weight="700" text-anchor="middle">三维辅助制作</text>
+</g>
+<path d="M993 378L993 409" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M993 538L993 578" fill="none" stroke="#A74423" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="993" cy="378" r="6" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<circle cx="993" cy="578" r="6" fill="#FFFFFF" stroke="#A74423" stroke-width="3"/>
+<g id="technique-3" transform="translate(993 447)">
+<path d="M-67 28L-40 -13H40L67 28Z" fill="#DFF3EF" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-52 5H52M-26 28L-13 -13M26 28L13 -13" fill="none" stroke="#046C64" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-20" y="-35" width="40" height="49" rx="3" fill="#FFFFFF" stroke="#162F43" stroke-width="3"/>
+<circle cx="0" cy="-22" r="6" fill="#A74423"/>
+<path d="M-12 5Q0 -24 12 5Z" fill="#A74423"/>
+<text x="0" y="77" font-size="26" fill="#162F43" font-weight="700" text-anchor="middle">二维角色与 3D 场景</text>
+</g>
+<path d="M1340 378L1340 409" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1340 538L1340 578" fill="none" stroke="#A74423" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="1340" cy="378" r="6" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<circle cx="1340" cy="578" r="6" fill="#FFFFFF" stroke="#A74423" stroke-width="3"/>
+<g id="technique-4" transform="translate(1340 447)">
+<circle cx="0" cy="-1" r="31" fill="#DFF3EF" stroke="#162F43" stroke-width="3"/>
+<path d="M0 -32C-23 -18 -23 16 0 30C23 16 23 -18 0 -32M-30 -7Q0 -18 30 -7" fill="none" stroke="#046C64" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-41 -9C-88 13 27 30 53 6Q61 -2 42 -9M43 -1L42 -9L52 -12" fill="none" stroke="#A74423" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="0" y="77" font-size="26" fill="#162F43" font-weight="700" text-anchor="middle">实时三维表达</text>
+</g>
+</g>
+<g id="research-question">
+<rect x="52" y="832" width="1456" height="110" rx="14" fill="#E6EEF4"/>
+<text x="82" y="897" font-size="27" fill="#162F43" font-weight="700" text-anchor="start">研究问题</text>
+<path d="M224 854L224 920" fill="none" stroke="#94AFC0" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="258" y="880" font-size="26" fill="#162F43" font-weight="500" text-anchor="start">保留原有三维曲面与形变时，怎样让眼角、发束的像素关系随物体移动，</text>
+<text x="258" y="918" font-size="26" fill="#162F43" font-weight="500" text-anchor="start">同时让剪影和遮挡随视角改变？</text>
+</g>
+</svg>

@@ -5,6 +5,12 @@
 
 ![HiBit：原始模型到模型内生像素渲染](docs/images/cover-zh.png)
 
+## 研究报告 · Research report
+
+- [互动研究报告 / Interactive research report](https://ycz15262746.github.io/HiBit/research/)
+- [中文全文 / Full Chinese report](docs/research/HiBit_Research_ZH.md)
+- [第二期技术研究 / Technical breakdown](https://youtu.be/WQrXA4bj5iE)
+- [第一期效果演示 / Rendering demonstration](https://youtu.be/6ABSeHTr534)
 ## 实际渲染效果
 
 下图来自本地交互式观察台的真实渲染，并非预渲染或全屏像素滤镜。左为原始三维模型，右为 HiBit 处理效果；同一模型、姿态、视角及光照。

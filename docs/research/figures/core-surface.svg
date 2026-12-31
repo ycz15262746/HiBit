@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+<title id="title">一格跨两面，两片共用一个身份</title>
+<desc id="desc">四乘四方片沿对角线分成两张源面。放大格中两片各占半格，反向共边且参数重叠，形变后两片仍用同一对源顶点。</desc>
+<g font-family="Microsoft YaHei, Noto Sans CJK SC, sans-serif" stroke-linejoin="round" stroke-linecap="round">
+<rect x="0" y="0" width="1280" height="720" rx="0" fill="#f7f9f8" stroke="none" stroke-width="1"/>
+<rect x="44" y="35" width="64" height="46" rx="7" fill="#122e43" stroke="none" stroke-width="0"/>
+<text x="76" y="67" font-size="25" fill="#ffffff" font-weight="700" text-anchor="middle">06</text>
+<text x="128" y="70" font-size="32" fill="#122e43" font-weight="700" text-anchor="start">一格跨两面，两片共用一个身份</text>
+<text x="1234" y="67" font-size="18" fill="#496174" font-weight="700" text-anchor="end">HiBit   /   CORE     +     06</text>
+<rect x="44" y="114" width="388" height="500" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<rect x="448" y="114" width="392" height="500" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<rect x="856" y="114" width="380" height="500" rx="16" fill="#ffffff" stroke="#c9d6dc" stroke-width="1.4"/>
+<text x="66" y="159" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">A   源面按格裁切</text>
+<text x="470" y="159" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">B   检查共边与归并</text>
+<text x="878" y="159" font-size="22" fill="#122e43" font-weight="700" text-anchor="start">C   代入当前顶点</text>
+<text x="66" y="195" font-size="20" fill="#496174" font-weight="400" text-anchor="start">边长 4，粒长 g = 1</text>
+<text x="470" y="195" font-size="20" fill="#496174" font-weight="400" text-anchor="start">放大左下角为 (1, 1) 的格</text>
+<text x="878" y="195" font-size="20" fill="#496174" font-weight="400" text-anchor="start">共边两端跟随源网格移动</text>
+<rect x="104" y="241" width="268" height="268" rx="0" fill="#e6f6f0" stroke="none" stroke-width="1"/>
+<polygon points="104,509 372,509 372,241" fill="#e8effb" stroke="none" stroke-width="1"/>
+<polyline points="104,509 372,509" fill="none" stroke="#496174" stroke-width="1.4"/>
+<polyline points="104,509 104,241" fill="none" stroke="#496174" stroke-width="1.4"/>
+<text x="104" y="536" font-size="17" fill="#496174" font-weight="400" text-anchor="middle">0</text>
+<text x="86" y="515" font-size="17" fill="#496174" font-weight="400" text-anchor="end">0</text>
+<polyline points="104,442 372,442" fill="none" stroke="#496174" stroke-width="1.4"/>
+<polyline points="171,509 171,241" fill="none" stroke="#496174" stroke-width="1.4"/>
+<text x="171" y="536" font-size="17" fill="#496174" font-weight="400" text-anchor="middle">1</text>
+<text x="86" y="448" font-size="17" fill="#496174" font-weight="400" text-anchor="end">1</text>
+<polyline points="104,375 372,375" fill="none" stroke="#496174" stroke-width="1.4"/>
+<polyline points="238,509 238,241" fill="none" stroke="#496174" stroke-width="1.4"/>
+<text x="238" y="536" font-size="17" fill="#496174" font-weight="400" text-anchor="middle">2</text>
+<text x="86" y="381" font-size="17" fill="#496174" font-weight="400" text-anchor="end">2</text>
+<polyline points="104,308 372,308" fill="none" stroke="#496174" stroke-width="1.4"/>
+<polyline points="305,509 305,241" fill="none" stroke="#496174" stroke-width="1.4"/>
+<text x="305" y="536" font-size="17" fill="#496174" font-weight="400" text-anchor="middle">3</text>
+<text x="86" y="314" font-size="17" fill="#496174" font-weight="400" text-anchor="end">3</text>
+<polyline points="104,241 372,241" fill="none" stroke="#496174" stroke-width="1.4"/>
+<polyline points="372,509 372,241" fill="none" stroke="#496174" stroke-width="1.4"/>
+<text x="372" y="536" font-size="17" fill="#496174" font-weight="400" text-anchor="middle">4</text>
+<text x="86" y="247" font-size="17" fill="#496174" font-weight="400" text-anchor="end">4</text>
+<rect x="104" y="442" width="67" height="67" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<polygon points="104,509 171,509 171,442" fill="#afc6ec" stroke="none" stroke-width="1"/>
+<rect x="171" y="375" width="67" height="67" rx="0" fill="#007c72" stroke="none" stroke-width="1"/>
+<polygon points="171,442 238,442 238,375" fill="#315da8" stroke="none" stroke-width="1"/>
+<rect x="238" y="308" width="67" height="67" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<polygon points="238,375 305,375 305,308" fill="#afc6ec" stroke="none" stroke-width="1"/>
+<rect x="305" y="241" width="67" height="67" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<polygon points="305,308 372,308 372,241" fill="#afc6ec" stroke="none" stroke-width="1"/>
+<polyline points="104,509 372,241" fill="none" stroke="#122e43" stroke-width="2.5"/>
+<rect x="171" y="375" width="67" height="67" rx="0" fill="none" stroke="#be4e22" stroke-width="3.5"/>
+<text x="125" y="284" font-size="21" fill="#007c72" font-weight="700" text-anchor="start">面 1</text>
+<text x="315" y="480" font-size="21" fill="#315da8" font-weight="700" text-anchor="start">面 0</text>
+<polyline points="240,377 354,324 434,324" fill="none" stroke="#be4e22" stroke-width="1.6" stroke-dasharray="6 6"/>
+<polyline points="417,324 437,324" fill="none" stroke="#be4e22" stroke-width="2.5"/>
+<polygon points="444,324 432,319 432,329" fill="#be4e22" stroke="none" stroke-width="1"/>
+<text x="238" y="582" font-size="21" fill="#122e43" font-weight="700" text-anchor="middle">20 张裁片   →   16 个单元</text>
+<rect x="524" y="233" width="232" height="232" rx="0" fill="#b8e6d9" stroke="none" stroke-width="1"/>
+<polygon points="524,465 756,465 756,233" fill="#b1c8ee" stroke="none" stroke-width="1"/>
+<rect x="524" y="233" width="232" height="232" rx="0" fill="none" stroke="#122e43" stroke-width="2.3"/>
+<polyline points="524,465 756,233" fill="none" stroke="#122e43" stroke-width="2.5"/>
+<polyline points="581,394 686.05,288.95" fill="none" stroke="#007c72" stroke-width="3"/>
+<polygon points="691,284 678.979,288.95 686.05,296.021" fill="#007c72" stroke="none" stroke-width="1"/>
+<polyline points="699,304 593.95,409.05" fill="none" stroke="#315da8" stroke-width="3"/>
+<polygon points="589,414 601.021,409.05 593.95,401.979" fill="#315da8" stroke="none" stroke-width="1"/>
+<circle cx="524" cy="465" r="6" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="756" cy="233" r="6" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<text x="580" y="287" font-size="22" fill="#007c72" font-weight="700" text-anchor="middle">面 1</text>
+<text x="580" y="321" font-size="21" fill="#007c72" font-weight="400" text-anchor="middle">½ 格</text>
+<text x="701" y="392" font-size="22" fill="#315da8" font-weight="700" text-anchor="middle">面 0</text>
+<text x="701" y="426" font-size="21" fill="#315da8" font-weight="400" text-anchor="middle">½ 格</text>
+<text x="644" y="508" font-size="20" fill="#122e43" font-weight="700" text-anchor="middle">共边参数 ξ ∈ [ ¼, ½ ]</text>
+<text x="644" y="546" font-size="19" fill="#496174" font-weight="400" text-anchor="middle">走向相反，有效长度大于零</text>
+<text x="644" y="582" font-size="20" fill="#122e43" font-weight="700" text-anchor="middle">同材质  ·  同图表  ·  同格</text>
+<polygon points="917,437 942,251 1151,280" fill="#b8e6d9" stroke="#007c72" stroke-width="2.4"/>
+<polygon points="917,437 1151,280 1176,397" fill="#b1c8ee" stroke="#315da8" stroke-width="2.4"/>
+<polyline points="917,437 1151,280" fill="none" stroke="#122e43" stroke-width="3"/>
+<circle cx="917" cy="437" r="6.5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<circle cx="1151" cy="280" r="6.5" fill="#be4e22" stroke="#ffffff" stroke-width="2"/>
+<text x="996" y="315" font-size="20" fill="#007c72" font-weight="700" text-anchor="middle">面 1</text>
+<text x="1116" y="374" font-size="20" fill="#315da8" font-weight="700" text-anchor="middle">面 0</text>
+<text x="1046" y="495" font-size="19" fill="#496174" font-weight="400" text-anchor="middle">共边点仍满足</text>
+<text x="1046" y="536" font-size="23" fill="#122e43" font-weight="700" text-anchor="middle">(1 − ξ) P′(a) + ξ P′(b)</text>
+<text x="1046" y="582" font-size="20" fill="#122e43" font-weight="700" text-anchor="middle">单元 ID 不随形变重排</text>
+<polyline points="44,642 1236,642" fill="none" stroke="#c9d6dc" stroke-width="1.6"/>
+<text x="46" y="687" font-size="20" fill="#496174" font-weight="400" text-anchor="start">坐标相同、索引各自独立的缝不会被焊接。仅在角点相遇也不产生邻接。</text>
+<text x="1234" y="687" font-size="18" fill="#496174" font-weight="500" text-anchor="end">bindSurface   /   surfaceTriangles</text>
+</g>
+</svg>

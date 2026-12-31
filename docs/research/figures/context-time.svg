@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1030" viewBox="0 0 1560 1030" role="img" aria-labelledby="title desc" font-family="Noto Sans SC, Microsoft YaHei, sans-serif">
+<title id="title">蓄力中的平移：同一次移动，四种变化</title>
+<desc id="desc">八帧中姿态甲保持四帧，乙和丙各保持两帧。平台匀速平移，按相邻模拟样本插值。每帧都绘制并呈现。相同发梢经过固定屏幕格，第二至第四帧取到发色的格数从两格减至一格，再回到两格。</desc>
+<rect x="0" y="0" width="1560" height="1030" fill="#F6F9F9"/>
+<g id="heading">
+<rect x="52" y="39" width="9" height="20" fill="#046C64"/>
+<rect x="52" y="59" width="9" height="20" fill="#A74423"/>
+<text x="80" y="71" font-size="32" fill="#162F43" font-weight="700" text-anchor="start">蓄力中的平移：同一次移动，四种变化</text>
+<text x="52" y="121" font-size="25" fill="#40596A" font-weight="400" text-anchor="start">相机固定，平台匀速向右移动。八个等间隔时刻均按时绘制并呈现。数据仅作机制示意，未经性能实测。</text>
+</g>
+<g id="time-grid">
+<rect x="52" y="158" width="1456" height="686" rx="14" fill="#FFFFFF" stroke="#C7D6DA" stroke-width="2"/>
+<path d="M52 222V172Q52 158 66 158H1494Q1508 158 1508 172V222Z" fill="#E5EDF2"/>
+<text x="80" y="199" font-size="26" fill="#162F43" font-weight="700" text-anchor="start">观察时刻</text>
+<path d="M224 190H291M282 182L291 190L282 198" fill="none" stroke="#40596A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="398" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">1</text>
+<text x="546" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">2</text>
+<path d="M472 222L472 838" fill="none" stroke="#D6E1E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="694" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">3</text>
+<path d="M620 222L620 838" fill="none" stroke="#D6E1E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="842" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">4</text>
+<path d="M768 222L768 838" fill="none" stroke="#D6E1E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="990" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">5</text>
+<path d="M916 222L916 838" fill="none" stroke="#D6E1E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1138" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">6</text>
+<path d="M1064 222L1064 838" fill="none" stroke="#D6E1E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1286" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">7</text>
+<path d="M1212 222L1212 838" fill="none" stroke="#D6E1E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<text x="1434" y="200" font-size="27" fill="#162F43" font-weight="700" text-anchor="middle">8</text>
+<path d="M1360 222L1360 838" fill="none" stroke="#D6E1E4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 7"/>
+<path d="M53 222L1507 222" fill="none" stroke="#C7D6DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 360L1507 360" fill="none" stroke="#C7D6DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 514L1507 514" fill="none" stroke="#C7D6DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53 626L1507 626" fill="none" stroke="#C7D6DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M324 159L324 843" fill="none" stroke="#C7D6DA" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="held-poses">
+<text x="80" y="278" font-size="27" fill="#046C64" font-weight="700" text-anchor="start">姿态或精灵图</text>
+<text x="80" y="319" font-size="24" fill="#40596A" font-weight="400" text-anchor="start">只改变手臂</text>
+<rect x="336" y="236" width="568" height="108" rx="10" fill="#DFF3EF"/>
+<rect x="928" y="236" width="272" height="108" rx="10" fill="#E6ECF6"/>
+<rect x="1224" y="236" width="272" height="108" rx="10" fill="#DFF3EF"/>
+<g id="arm-1" transform="translate(398 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L10 27L10 1" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="10" cy="1" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">甲</text>
+</g>
+<g id="arm-2" transform="translate(546 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L10 27L10 1" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="10" cy="1" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">甲</text>
+</g>
+<g id="arm-3" transform="translate(694 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L10 27L10 1" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="10" cy="1" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">甲</text>
+</g>
+<g id="arm-4" transform="translate(842 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L10 27L10 1" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="10" cy="1" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">甲</text>
+</g>
+<g id="arm-5" transform="translate(990 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L12 22L25 -4" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="25" cy="-4" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">乙</text>
+</g>
+<g id="arm-6" transform="translate(1138 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L12 22L25 -4" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="25" cy="-4" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">乙</text>
+</g>
+<g id="arm-7" transform="translate(1286 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L14 14L39 13" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="13" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">丙</text>
+</g>
+<g id="arm-8" transform="translate(1434 263)">
+<circle cx="-14" cy="-5" r="10" fill="#162F43"/>
+<path d="M-28 32L-23 13Q-16 8 -7 13L-1 32Z" fill="#162F43"/>
+<path d="M-9 17L14 14L39 13" fill="none" stroke="#046C64" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="39" cy="13" r="7" fill="#046C64"/>
+<circle cx="-9" cy="17" r="4" fill="#FFFFFF"/>
+<text x="0" y="70" font-size="25" fill="#162F43" font-weight="700" text-anchor="middle">丙</text>
+</g>
+</g>
+<g id="motion">
+<text x="80" y="407" font-size="27" fill="#162F43" font-weight="700" text-anchor="start">位置推进与插值</text>
+<circle cx="90" cy="444" r="8" fill="#046C64"/>
+<text x="112" y="453" font-size="24" fill="#40596A" font-weight="400" text-anchor="start">模拟位置样本</text>
+<circle cx="90" cy="482" r="8" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<text x="112" y="491" font-size="24" fill="#40596A" font-weight="400" text-anchor="start">插值后的位置</text>
+<path d="M355 483V390M348 398L355 390L362 398" fill="none" stroke="#40596A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M398 475L1434 405" fill="none" stroke="#046C64" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M1434 405L1490 401" fill="none" stroke="#046C64" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 7"/>
+<circle cx="398" cy="475" r="10" fill="#046C64" stroke="#046C64" stroke-width="3"/>
+<text x="398" y="453" font-size="26" fill="#046C64" font-weight="700" text-anchor="middle">A</text>
+<circle cx="546" cy="465" r="10" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<text x="546" y="504" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">插值</text>
+<circle cx="694" cy="455" r="10" fill="#046C64" stroke="#046C64" stroke-width="3"/>
+<text x="694" y="433" font-size="26" fill="#046C64" font-weight="700" text-anchor="middle">B</text>
+<circle cx="842" cy="445" r="10" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<text x="842" y="484" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">插值</text>
+<circle cx="990" cy="435" r="10" fill="#046C64" stroke="#046C64" stroke-width="3"/>
+<text x="990" y="413" font-size="26" fill="#046C64" font-weight="700" text-anchor="middle">C</text>
+<circle cx="1138" cy="425" r="10" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<text x="1138" y="464" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">插值</text>
+<circle cx="1286" cy="415" r="10" fill="#046C64" stroke="#046C64" stroke-width="3"/>
+<text x="1286" y="393" font-size="26" fill="#046C64" font-weight="700" text-anchor="middle">D</text>
+<circle cx="1434" cy="405" r="10" fill="#FFFFFF" stroke="#046C64" stroke-width="3"/>
+<text x="1434" y="444" font-size="24" fill="#40596A" font-weight="400" text-anchor="middle">插值</text>
+</g>
+<g id="rendered-frames">
+<text x="80" y="557" font-size="27" fill="#162F43" font-weight="700" text-anchor="start">绘制并呈现</text>
+<text x="80" y="598" font-size="24" fill="#40596A" font-weight="400" text-anchor="start">每次均完成一帧</text>
+<g id="frame-1" transform="translate(398 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frame-2" transform="translate(546 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frame-3" transform="translate(694 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frame-4" transform="translate(842 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frame-5" transform="translate(990 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frame-6" transform="translate(1138 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frame-7" transform="translate(1286 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g id="frame-8" transform="translate(1434 568)">
+<rect x="-31" y="-24" width="62" height="42" rx="5" fill="#EFF5F8" stroke="#162F43" stroke-width="3"/>
+<path d="M-15 27L15 27" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 18L0 26" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-11 -3L-3 5L12 -10" fill="none" stroke="#046C64" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g id="spatial-sampling">
+<text x="80" y="678" font-size="27" fill="#A74423" font-weight="700" text-anchor="start">发梢空间采样</text>
+<text x="80" y="721" font-size="24" fill="#40596A" font-weight="400" text-anchor="start">固定格心取样</text>
+<text x="80" y="811" font-size="24" fill="#40596A" font-weight="400" text-anchor="start">填色表示取到发色</text>
+<g id="sample-1" transform="translate(398 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-43.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-43.5 -54L-43.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23.5 -54L23.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+</g>
+<g id="sample-2" transform="translate(546 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-38.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-38.5 -54L-38.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.5 -54L28.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+</g>
+<g id="sample-3" transform="translate(694 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-33.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-33.5 -54L-33.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M33.5 -54L33.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+</g>
+<g id="sample-4" transform="translate(842 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-28.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-28.5 -54L-28.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M38.5 -54L38.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+</g>
+<g id="sample-5" transform="translate(990 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-23.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-23.5 -54L-23.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43.5 -54L43.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+</g>
+<g id="sample-6" transform="translate(1138 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-18.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18.5 -54L-18.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M48.5 -54L48.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+</g>
+<g id="sample-7" transform="translate(1286 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-13.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-13.5 -54L-13.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M53.5 -54L53.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+</g>
+<g id="sample-8" transform="translate(1434 700)">
+<rect x="-54" y="-54" width="108" height="108" fill="#FFFFFF"/>
+<rect x="-8.5" y="-54" width="67" height="108" fill="#FFD2AE"/>
+<path d="M-54 -54L-54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -54L54 -54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-18 -54L-18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 -18L54 -18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M18 -54L18 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 18L54 18" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M54 -54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-54 54L54 54" fill="none" stroke="#93ABBA" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-8.5 -54L-8.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M58.5 -54L58.5 54" fill="none" stroke="#A74423" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M-36 -5L-36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-52" y="85" width="32" height="32" rx="2" fill="#FFFFFF" stroke="#8CA2B0" stroke-width="2"/>
+<path d="M0 -5L0 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="-16" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+<path d="M36 -5L36 5" fill="none" stroke="#162F43" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="20" y="85" width="32" height="32" rx="2" fill="#A74423" stroke="#A74423" stroke-width="2"/>
+</g>
+</g>
+<g id="reading-notes">
+<text x="56" y="890" font-size="24" fill="#40596A" font-weight="400" text-anchor="start">第 8 帧用 D 与图外的下一样本插值。橙色发梢等宽右移，短竖线标出三个固定格心。</text>
+<rect x="52" y="918" width="1456" height="76" rx="12" fill="#E6EEF4"/>
+<text x="80" y="966" font-size="25" fill="#162F43" font-weight="700" text-anchor="start">第 2 至 4 帧，姿态未变，取到发色的格数却从 2 变 1 再变 2。</text>
+<text x="877" y="966" font-size="24" fill="#046C64" font-weight="700" text-anchor="start">流畅补间或有意抽帧可独立选择，画风不限定帧率。</text>
+</g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1176" height="570" viewBox="0 0 1176 570" role="img" aria-labelledby="t d">
+<title id="t">可见段被截短，整条线的台阶位置仍有依据</title>
+<desc id="d">同一路径的三次机制演示。上图有密集的几何检查点和较粗的台阶。中图遮挡物盖住一段，右侧台阶保留原位置。下图是反例，右段以切口为起点重排，造成台阶错位。</desc>
+<style>text{fill:#183742;font-family:"Microsoft YaHei","Noto Sans CJK SC",sans-serif;font-size:19px}.title{font-size:30px;font-weight:700}.sub{font-size:23px;font-weight:700}.detail{fill:#48626b;font-size:18px}</style>
+<defs>
+<path id="source" d="M335 10L1115 106" stroke="#809ba2" stroke-width="2"/>
+<path id="ink" d="M335 10H432V22H530V34H627V46H725V58H822V70H920V82H1017V94H1115" stroke="#116569" fill="none" stroke-width="12"/>
+<g id="front"><path d="M609 -3H801V109H609Z" fill="#e9c69c"/><path d="M609 -3V109M801 -3V109" stroke="#b77641" stroke-width="2"/><text text-anchor="middle" x="705" y="62">前景遮挡</text></g>
+</defs>
+<rect width="1176" height="570" fill="#f8f9f6"/>
+<text x="48" y="53" class="title">一条线，两种密度</text><text x="1128" y="51" text-anchor="end">D36 → D39　/　机制示意</text>
+<path d="M48 79H1128M48 506H1128" stroke="#bdcdcf"/>
+<path d="M822 100V490M920 100V490M1017 100V490" stroke="#859ca3" stroke-dasharray="4 6" fill="none"/>
+<g transform="translate(0 99)">
+<text x="48" y="42" class="sub">完整源段</text><text x="48" y="76" class="detail">验面可以比落笔更密</text>
+<use href="#ink"/><path d="M335 10L1115 106" fill="none" stroke="#beddda" stroke-width="2"/>
+<path d="M335 10L1115 106" fill="none" stroke="#152e39" stroke-width="6" stroke-linecap="round" stroke-dasharray="0.1 21.7"/>
+</g>
+<g transform="translate(0 234)">
+<text x="48" y="42" class="sub">沿原段裁切</text><text x="48" y="76" class="detail">遮挡两侧保留原转折</text>
+<use href="#source"/><use href="#ink"/><use href="#front"/>
+</g>
+<g transform="translate(0 369)">
+<text x="48" y="42" class="sub" style="fill:#9f442e">反例　从切口重排</text><text x="48" y="76" class="detail">切口一动，后段也会换位</text>
+<use href="#source"/><path d="M335 10H432V22H530V34H610" stroke="#116569" fill="none" stroke-width="12"/>
+<path d="M801 67H898V79H996V91H1093V103H1115" stroke="#b94d34" fill="none" stroke-width="12"/><use href="#front"/>
+</g>
+<text x="48" y="546" class="detail">深色点代表几何检查，青色代表方笔。竖虚线对齐原来的转折位置。图中长度、角度和点数仅为示意。</text>
+</svg>
